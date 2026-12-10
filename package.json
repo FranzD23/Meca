@@ -1,0 +1,33 @@
+{
+  "name": "mecanica-automotriz-d-platform",
+  "version": "1.0.0",
+  "private": true,
+  "workspaces": [
+    "packages/*",
+    "apps/*"
+  ],
+  "scripts": {
+    "dev:ecommerce": "npm --workspace=apps/ecommerce run dev",
+    "dev:pwa": "npm --workspace=apps/pwa run dev",
+    "dev:admin": "npm --workspace=apps/admin run dev",
+    "build:ecommerce": "npm --workspace=apps/ecommerce run build",
+    "build:pwa": "npm --workspace=apps/pwa run build",
+    "build:admin": "npm --workspace=apps/admin run build",
+    "build": "npm --workspace=@mecanica-d/shared run build && npm --workspace=apps/ecommerce run build && npm --workspace=apps/pwa run build && npm --workspace=apps/admin run build"
+  },
+  "dependencies": {
+    "lucide-react": "^0.395.0",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1"
+  },
+  "devDependencies": {
+    "@types/react": "^18.3.3",
+    "@types/react-dom": "^18.3.0",
+    "@vitejs/plugin-react": "^4.3.1",
+    "autoprefixer": "^10.4.19",
+    "postcss": "^8.4.38",
+    "tailwindcss": "^3.4.4",
+    "typescript": "^5.4.5",
+    "vite": "^5.3.1"
+  }
+}
